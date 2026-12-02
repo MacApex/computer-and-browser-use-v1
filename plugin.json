@@ -1,0 +1,17 @@
+{
+  "name": "computer-and-browser-use-v1",
+  "displayName": "Computer & Browser Use - V1",
+  "version": "1.0.0",
+  "description": "Unified macOS background Computer Use (Cua Driver + Gemini) and persistent Browser Automation (Chrome DevTools MCP, built-in browser routing, and Playwright helpers) with non-intrusive execution and human-in-the-loop verification.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run a preflight health check on my macOS Computer Use and Browser Automation stack",
+    "Automate a multi-step native macOS app task in the background without stealing cursor focus",
+    "Inspect and test a web workflow using persistent browser sessions with human-in-the-loop sign-in"
+  ],
+  "author": {
+    "name": "Antigravity Lab",
+    "url": "https://aistudio.google.com/learn/partner-cua-computer-use-gemini"
+  },
+  "homepage": "https://aistudio.google.com/learn/partner-cua-computer-use-gemini"
+}

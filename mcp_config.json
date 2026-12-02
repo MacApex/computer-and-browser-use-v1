@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "cua-driver": {
+      "command": "cua-driver",
+      "args": [
+        "mcp"
+      ],
+      "env": {}
+    },
+    "chrome-devtools-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest",
+        "--backgroundNewPages",
+        "--categoryExtensions"
+      ],
+      "env": {}
+    }
+  }
+}
